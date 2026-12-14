@@ -1068,10 +1068,10 @@ chalk@^4.0.0, chalk@^4.1.0:
   optionalDependencies:
     fsevents "~2.3.2"
 
-chota@^0.8.0:
-  version "0.8.0"
-  resolved "https://registry.yarnpkg.com/chota/-/chota-0.8.0.tgz#46a2d87c9eea7e811017e5b410745b839a9f343a"
-  integrity sha512-6Y6MrULPNVup+9i+bFF5mXvifw4/N0AqcTO6VkhRcmRqY0XD2/EKq2kD8y7dX/PJnDq9ruHl2NURlPtGkMSNsg==
+chota@^0.9.0:
+  version "0.9.2"
+  resolved "https://registry.yarnpkg.com/chota/-/chota-0.9.2.tgz#0f9306619e9263efba0ee2fb581b3658129990dd"
+  integrity sha512-DmCHT/R+yMr/aYQuokkJeNIjknSgpMpM9mR0tDlqPu8A+lGo9TS/KFPpze5Q9PPrCWenp/VG7Y10usyNDoIygQ==
 
 chrome-trace-event@^1.0.2:
   version "1.0.3"
